@@ -1,2 +1,1 @@
-# quiz
-The game about quiz (mathemagic)
+# checkers-for-dummies
